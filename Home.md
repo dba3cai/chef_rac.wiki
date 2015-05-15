@@ -1,3 +1,9 @@
+This is a cookbook of Chef.
+If you want to know more about chef. Please review the official website : chef.io 
+Or you can visit my website www.dba3cai.com to get more knowledge.
+
+Once you setup the chef system, you can simply deploy the rac on multi-nodes in less time. Almost procedures are automotive. 
+
 rac Cookbook
 ============
 This Cookbook is currently install the oracle rac multi-nodes on OEL 7.
